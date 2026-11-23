@@ -342,49 +342,6 @@ Vercel • Netlify • Streamlit • n8n • Jupyter • Linux Terminal
 
 ---
 
-# 🧠 Engineering Principles
-
-```text
-Software Engineering
-├── Clean Code
-├── SOLID Principles
-├── Design Patterns
-├── Modularity
-├── Reusability
-├── Testing
-├── Debugging
-└── Documentation
-
-Computer Science
-├── Data Structures
-├── Algorithms
-├── Operating Systems
-├── DBMS
-├── Computer Networks
-├── Computer Architecture
-└── Distributed Systems
-
-AI Engineering
-├── Machine Learning
-├── Deep Learning
-├── LLMs
-├── RAG
-├── AI Agents
-├── Vector Search
-├── Multi-Agent Systems
-└── AI Applications
-
-Cloud & Backend
-├── REST APIs
-├── Databases
-├── AWS
-├── Google Cloud
-├── Docker
-├── CI/CD
-└── Scalable Architecture
-```
-
----
 
 # 🎯 Career Goals
 
