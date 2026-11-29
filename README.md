@@ -166,7 +166,7 @@ ETL • Data Processing • Feature Engineering • Data Pipelines
 SQL • NoSQL • Database Design • Normalization • Indexing • Transactions •
 Joins • Query Optimization • ACID • CAP Theorem • Data Modeling
 
----
+----
 
 # 🌐 Frontend Development
 
