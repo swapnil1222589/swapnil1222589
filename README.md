@@ -357,7 +357,7 @@ Vercel • Netlify • Streamlit • n8n • Jupyter • Linux Terminal
 | 💻 Prepare for top-tier Software Engineering opportunities | 🟡 In progress |
 | 🤝 Collaborate with global developer communities | 🟡 Getting started |
 
----
+----
 
 # 🏆 Open Source & Developer Journey
 
