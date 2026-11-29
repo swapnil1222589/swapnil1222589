@@ -183,7 +183,7 @@ Joins • Query Optimization • ACID • CAP Theorem • Data Modeling
 Responsive Design • UI/UX • Accessibility • Web Performance •
 Component Architecture • State Management • API Integration
 
----
+----
 
 # ⚙️ Backend & API Development
 
