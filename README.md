@@ -243,7 +243,7 @@ Design Patterns • SOLID Principles • Clean Code • Modular Architecture •
 API Design • System Design • Scalability • Performance Optimization •
 Debugging • Code Review • Documentation
 
----
+----
 
 ### 🧠 Computer Science Fundamentals
 
