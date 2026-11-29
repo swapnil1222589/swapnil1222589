@@ -51,7 +51,7 @@
 | 🔐 **Password Manager** | Password management application using Python and JSON. | `Python` `Security` |
 | 💰 **Expense Tracker** | Expense management application using Python and CSV. | `Python` `Data` |   
 
----
+----
 ## 🏅 Open Source Contributions — 6 Merged PRs
 
 <p align="center">
