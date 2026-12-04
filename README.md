@@ -120,7 +120,7 @@ Recommendation Systems
 <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black">   
 </p>
 
-**GenAI Skills**
+**GenAI Skills** 
 
 LLMs • Prompt Engineering • RAG • Embeddings • Vector Search •
 Vector Databases • AI Agents • Agentic AI • Multi-Agent Systems •
