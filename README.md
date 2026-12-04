@@ -52,7 +52,7 @@
 | 💰 **Expense Tracker** | Expense management application using Python and CSV. | `Python` `Data` |   
 
 ----
-## 🏅 Open Source Contributions — 6 Merged PRs
+## 🏅 Open Source Contributions — 6 Merged PRs 
 
 <p align="center">
   <img src="https://img.shields.io/badge/Merged%20PRs-6-brightgreen?style=for-the-badge&logo=github" alt="6 merged pull requests">
