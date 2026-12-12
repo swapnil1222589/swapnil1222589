@@ -39,19 +39,17 @@
 
 ---  
 
-# 🚀 Featured Projects   
+# 🚀 Featured Projects
 
 | Project | Description | Focus |
 |---|---|---|
-| 🤖 **AI Interview Simulator** | AI-powered platform that simulates technical and behavioral interviews. | `AI` `LLMs` `GenAI` |   
-| 📰 **Fake News Detector** | Machine learning application for detecting potentially misleading news using NLP. | `Python` `ML` `NLP` |
-| 🌐 **EduSphere** | Education-focused web application providing learning resources and digital tools. | `React` `Web Dev` |
-| 🤖 **Trading Bot** | Automated trading project exploring algorithmic decision-making. | `Python` `Automation` |
-| 🎓 **Student Management System** | CLI application for managing student information. | `Python` `CLI` | 
-| 🔐 **Password Manager** | Password management application using Python and JSON. | `Python` `Security` |
-| 💰 **Expense Tracker** | Expense management application using Python and CSV. | `Python` `Data` |   
+| 🛡️ **[AgentShield](https://github.com/swapnil1222589/AgentShield)** | AI Agent Security Gateway that detects prompt injection, prevents unauthorized tool calls, protects sensitive data, and maintains security audit trails. | `Python` `FastAPI` `AI Security` `React` |
+| ⚙️ **[InfraShift](https://github.com/swapnil1222589/InfraShift)** | AI-powered infrastructure risk analysis platform that evaluates GitHub pull requests, predicts operational impact, and generates risk reports with actionable recommendations. | `Python` `FastAPI` `AWS` `AI` |
+| 🔗 **[HookForge](https://github.com/swapnil1222589/hookforge)** | Open-source webhook reliability platform featuring HMAC-SHA256 verification, event monitoring, automatic retries, event replay, and delivery analytics. | `FastAPI` `PostgreSQL` `Redis` `Vue.js` |
+| 🚦 **[AI Traffic Vision](https://github.com/swapnil1222589/AI-Traffic-Vision)** | Real-time computer vision traffic monitoring system that detects and tracks vehicles, counts line crossings, estimates traffic density and congestion, and generates analytics reports. | `Python` `YOLOv8` `OpenCV` `ByteTrack` `Streamlit` |
+| 🌍 **[Open Source Contributions](https://github.com/swapnil1222589)** | Contributing to real-world open-source projects including Kestra and Commons Android through bug fixes, frontend improvements, regression testing, and Kotlin code quality enhancements. | `Java` `Kotlin` `Vue.js` `Testing` |
 
-----
+---
 ## 🏅 Open Source Contributions — 6 Merged PRs 
 
 <p align="center">
