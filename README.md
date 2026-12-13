@@ -13,7 +13,7 @@
 <br/><br/>
 
 <!-- 3. Technology Stack -->
-<img src="./assets/stack.svg?v=1" alt="Swapnil Ghuge Technology Stack" width="100%" />
+<img src="./assets/stack.svg?v=2" alt="Swapnil Ghuge Technology Stack" width="100%" />
 
 <br/><br/>
 
