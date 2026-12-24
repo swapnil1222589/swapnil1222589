@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- 1. Hero Introduction -->
-<a href="https://github.com/swapnil1222589">
+<a href="https://github.com/swapnil1222589"> 
   <img src="./assets/hero.svg?v=1" alt="Swapnil Ghuge — Developer, Open Source Contributor, AI Builder, Co-founder & CTO" width="100%" />
 </a>
  
