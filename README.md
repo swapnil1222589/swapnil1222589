@@ -1,4 +1,4 @@
-<div align="center"> 
+<div align="center">
 
 <!-- 1. Hero Introduction -->
 <a href="https://github.com/swapnil1222589"> 
@@ -6,7 +6,7 @@
 </a>
  
 <br/><br/>
- 
+
 <!-- 2. About and Interests -->
 <img src="./assets/about-life.svg?v=1" alt="What I Do and Beyond Code — Swapnil Ghuge" width="100%" />
 
@@ -45,13 +45,14 @@
 
 | Project | Repository | Verified Merged Pull Requests |
 | :--- | :--- | :--- |
+| **Apple Core AI Models** | [apple/coreai-models](https://github.com/apple/coreai-models) | [PR #721](https://github.com/apple/coreai-models/pull/721) |
 | **Kestra** | [kestra-io/kestra](https://github.com/kestra-io/kestra) | [PR #22151](https://github.com/kestra-io/kestra/pull/22151) · [PR #21739](https://github.com/kestra-io/kestra/pull/21739) · [PR #21194](https://github.com/kestra-io/kestra/pull/21194) · [PR #20835](https://github.com/kestra-io/kestra/pull/20835) |
 | **Commons Android** | [commons-app/apps-android-commons](https://github.com/commons-app/apps-android-commons) | [PR #7095](https://github.com/commons-app/apps-android-commons/pull/7095) · [PR #7101](https://github.com/commons-app/apps-android-commons/pull/7101) · [PR #7107](https://github.com/commons-app/apps-android-commons/pull/7107) |
 
 </div>
 
 <br/>
- 
+
 <!-- 7. Current Focus -->
 <h2 align="center">Current Focus</h2>
 
