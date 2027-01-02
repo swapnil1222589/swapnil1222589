@@ -33,7 +33,7 @@
 | :--- | :--- | :--- | :--- |
 | **AgentShield** | AI Agent Security Gateway focused on prompt injection protection, tool-abuse prevention, and safer AI agent interactions. | <kbd>Python</kbd> <kbd>FastAPI</kbd> <kbd>AI Security</kbd> | [swapnil1222589/AgentShield](https://github.com/swapnil1222589/AgentShield) |
 | **InfraShift** | Infrastructure analysis and automation platform with a FastAPI backend and GitHub integration. | <kbd>Python</kbd> <kbd>FastAPI</kbd> <kbd>GitHub Integration</kbd> <kbd>DevOps</kbd> | [swapnil1222589/InfraShift](https://github.com/swapnil1222589/InfraShift) |
-
+ 
 </div>
 
 <br/>
