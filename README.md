@@ -7,7 +7,7 @@
  
 <br/><br/>
 
-<!-- 2. About and Interests -->
+<!-- 2. About and Interests --> 
 <img src="./assets/about-life.svg?v=1" alt="What I Do and Beyond Code — Swapnil Ghuge" width="100%" /> 
 
 <br/><br/>
